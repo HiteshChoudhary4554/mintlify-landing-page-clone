@@ -1,14 +1,23 @@
-# Mintlify Landing Page Clone
+# Mintlify-UI-Clone
 
-A static clone of the Mintlify landing page, built to practise HTML and CSS layouts.
+A beautiful **Mintlify UI Clone** built using **HTML, CSS**.
+This project is created for learning and assignment purposes by cloning the UI design.
 
-> For learning only. Not affiliated with Mintlify. Logos and images belong to their owners.
+> Not affiliated with Mintlify. Logos and images belong to their owners.
 
-[Live Demo](https://hiteshchoudhary4554.github.io/mintlify-landing-page-clone/)
+---
 
-## Tech stack
+## Live Demo
 
-HTML5 and CSS3 (Flexbox)
+🔗 Click here to view live project:
+https://hiteshchoudhary4554.github.io/mintlify-landing-page-clone/
+
+---
+
+## Technologies Used
+
+- HTML5
+- CSS3 (Flexbox)
 
 ## Sections
 
@@ -18,15 +27,27 @@ HTML5 and CSS3 (Flexbox)
 - Enterprise section with stats
 - Industry articles and closing section
 
-## Run locally
+## How to Use
 
-```bash
-git clone https://github.com/HiteshChoudhary4554/mintlify-landing-page-clone.git
-cd mintlify-landing-page-clone
-```
+1. Clone the repository:
 
-Open `index.html` in your browser.
+   ```bash
+   git clone https://github.com/HiteshChoudhary4554/mintlify-landing-page-clone.git
+   ```
+
+2. Open folder:
+
+   ```bash
+   cd mintlify-landing-page-clone
+   ```
+
+3. Open `index.html` in browser.
 
 ## Author
 
-[Hitesh Kumar](https://github.com/HiteshChoudhary4554)
+Hitesh Kumar
+GitHub: https://github.com/HiteshChoudhary4554
+
+## Output Screenshot
+
+![Project Screenshot](mintlify-ui-clone-output-screenshot.png)
